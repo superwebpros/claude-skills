@@ -1,0 +1,6 @@
+{
+  "name": "beads-team-sync",
+  "version": "0.1.0",
+  "description": "Automates the SuperWebPros beads<->Dolt team-sync workflow: one-time setup, a daily claim-then-push guardrail, and a doctor that diagnoses tunnel/remote/schema failure modes. Backed by a single Go MCP binary.",
+  "author": { "name": "Jesse Flores / SuperWebPros" }
+}
