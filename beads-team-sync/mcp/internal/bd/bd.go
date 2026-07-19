@@ -7,6 +7,7 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"path/filepath"
 	"regexp"
 	"strings"
 
@@ -128,4 +129,18 @@ func (c *Client) Bootstrap(ctx context.Context) error {
 func (c *Client) Claim(ctx context.Context, id string) error {
 	_, err := c.run(ctx, "update", id, "--claim")
 	return err
+}
+
+var prefixRe = regexp.MustCompile(`Detected Prefix:\s*(\S+)`)
+
+// ProjectName returns the detected issue prefix (used as the remote db name),
+// falling back to the directory's base name if detection fails.
+func ProjectName(r exec.Runner, dir string) string {
+	res, err := r.Run(context.Background(), "bd", "-C", dir, "info", "--schema")
+	if err == nil {
+		if m := prefixRe.FindStringSubmatch(res.Stdout); m != nil {
+			return m[1]
+		}
+	}
+	return filepath.Base(dir)
 }

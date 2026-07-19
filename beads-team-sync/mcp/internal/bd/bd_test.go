@@ -62,3 +62,11 @@ func TestDoltPushForceAddsFlag(t *testing.T) {
 		t.Fatalf("call = %q", calls[0])
 	}
 }
+
+func TestProjectNameFromPrefix(t *testing.T) {
+	f := &exec.Fake{}
+	f.Push("info --schema", exec.Result{Stdout: "  Detected Prefix: aiprocesspros\n"}, nil)
+	if got := ProjectName(f, "/tmp/whatever"); got != "aiprocesspros" {
+		t.Fatalf("ProjectName = %q", got)
+	}
+}
