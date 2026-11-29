@@ -77,7 +77,7 @@ https://github.com/superwebpros/claude-skills/tree/main/plugins/<plugin>/skills/
 | [director-kit](./plugins/director-kit/) | Direct AI video like a director: brief → assets → shot list → storyboard → animate, with optional fal.ai generation | `claude plugin install director-kit@superwebpros` |
 | [edit-kit](./plugins/edit-kit/) | Post-production for talking-head video: remove clap-marked flubs, render on Lambda, transcribe. Requires the private `superwebpros/compound-remotion` repo | `claude plugin install edit-kit@superwebpros` |
 | [incident-response](./plugins/incident-response/) | Run a fleet-wide security/ops incident with AI agents safely: audit, beads epic, canary changes, human gates, verifier, teardown | `claude plugin install incident-response@superwebpros` |
-| [msu-course](./plugins/msu-course/) | MSU SSC 490 course ops: lesson planning, post-class retrospectives, student-facing docs | `claude plugin install msu-course@superwebpros` |
+| [msu-course](./plugins/msu-course/) | MSU SSC 490 course ops: lesson planning, class decks, post-class retrospectives, student-facing docs | `claude plugin install msu-course@superwebpros` |
 
 Plugin skills are also installable individually with `npx skills add superwebpros/claude-skills --skill <name>`.
 
