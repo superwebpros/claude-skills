@@ -15,6 +15,7 @@ A PR is a claim: "this is current, it passes, and it does what the issue asked."
 - `git fetch origin`, then branch from `origin/<default>` (usually `main` or `master`): `git switch -c <branch> origin/<default>`, or a fresh worktree off it.
 - An existing clone is never "fresh enough", even if it is minutes old. Fetch first. If you must keep an existing branch, rebase it onto `origin/<default>` before you change anything.
 - Right before every push, check again: `git fetch origin && git rev-list --count HEAD..origin/<default>`. Anything above `0` means rebase, then re-run the checks.
+- An old clone with uncommitted changes: don't carry them over silently. Start a fresh worktree or clone; if those changes belong in your PR, stash them, apply them on the new branch, and say so in the PR.
 - Don't build in someone else's dirty checkout. Stage files by name, not `git add -A`.
 
 ## 2. Read the local rules before editing
@@ -38,11 +39,11 @@ If you cannot run the checks (tool missing and can't be installed, no network, n
 
 A test that fails because the behavior changed *as intended* is part of your change. Update its assertion to the new behavior **in the same PR**, and say why in the PR body ("expected three plans; the issue reduces it to one"). Never delete it, comment it out, mark it skipped, or loosen it until it proves nothing.
 
-A test that fails for a reason unrelated to your change: check whether it also fails on `origin/<default>`. Either way it stays red in your report. Name it in the PR, and don't call the PR ready.
+A test that fails for a reason unrelated to your change: check whether it also fails on `origin/<default>`. Either way it stays red in your report. Name it in the PR, and don't call the PR ready. If you have proved it fails identically on the default branch, put that evidence (command and output on both) in the PR and ask the human whether to mark ready anyway. Don't decide silently either way.
 
 ## 5. Never delete records
 
-Written records are append-only. Don't remove or rewrite: `_note` / comment fields in config, changelogs, `log.md` files, decision notes, dated history lines, or any written record of a live identifier (payment links, product or price ids, webhook ids, account ids). If a record is out of date, add a new dated line saying what changed; keep the old one. If a record looks like clutter, it is still the only copy. Leave it.
+Written records are append-only. Don't remove or rewrite records of ids, decisions or history: `_note` fields or comments that record them, changelogs, `log.md` files, decision notes, dated history lines, or any written record of a live identifier (payment links, product or price ids, webhook ids, account ids). If a record is out of date, add a new dated line saying what changed; keep the old one. If a record looks like clutter, it is still the only copy. Leave it. (Ordinary code comments that record none of these can be edited.)
 
 ## 6. The issue's checklist, item by item
 
@@ -84,7 +85,7 @@ sending template, a scheduled send). Write "none" if none.>
 
 ## 9. Ready means green
 
-Don't mark a PR ready, request review, or tell anyone it is done while any check is red, any checklist item is unanswered, or the branch is behind the default branch. Report the state as it is: "draft, 2 tests failing, one item needs a human."
+Don't mark a PR ready, request review, or tell anyone it is done while any check is red (unless a human said yes to the proven-on-default case in step 4), any checklist item is unanswered, or the branch is behind the default branch. Report the state as it is: "draft, 2 tests failing, one item needs a human."
 
 ## Rationalizations to reject
 

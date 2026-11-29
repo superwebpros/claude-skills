@@ -29,9 +29,9 @@ Make the first commit the canon change alone: the new value, plus a dated line r
 
 Grep the whole repo, not only the folder you were sent to. Search every form the value takes:
 
-- Formatted: `$97`, `97.00`, `97/mo`, `€97`
-- Bare numbers in code and data: `97`, `"97"`, `price: 97`
-- Minor units: `9700` (cents), and the old value in words ("ninety-seven")
+- Formatted: `$49`, `49.00`, `49/mo`, `€49`
+- Bare numbers in code and data: `49`, `"49"`, `price: 49`
+- Minor units: `4900` (cents), and the old value in words ("forty-nine")
 - Names, terms and dates the same way: old name, abbreviations, old date in each format used
 - Identifiers tied to the old value (a product id, a price id, a plan key)
 
@@ -51,7 +51,7 @@ For every hit, do exactly one of these:
 - **Change it** to read from the owner (preferred) or to the new value.
 - **List it** as an open item in the PR: path:line (or the system name), what it still says, and why you didn't change it (outside the repo, needs a human decision, no access).
 
-Don't change history: logs, changelogs, field notes, past invoices or receipts, dated decision records that say what was true then. Those are correct as written.
+Don't change history: logs, changelogs, field notes, past invoices or receipts, dated decision records that say what was true then. Those are correct as written. A page or message that states what a specific buyer paid (receipt, order confirmation, purchase history) is history too: list it, don't change it.
 
 Leave analytics keys or plan ids alone if renaming them would split old and new data; list them with the trade-off instead.
 
@@ -81,7 +81,7 @@ Searched for: <the patterns you grepped>
 |---|---|
 | "They only asked for the landing page." | They asked for the fact to change. A page that disagrees with checkout, ads or the doc is the bug. |
 | "Editing the canon doc exceeds my request." | Leaving it stale makes it contradict the page the moment you merge. Change it first. |
-| "My grep for `$97` came back clean." | Search bare numbers, cents, words, ids, and other folders. JSON-LD and analytics don't use `$`. |
+| "My grep for `$49` came back clean." | Search bare numbers, cents, words, ids, and other folders. JSON-LD and analytics don't use `$`. |
 | "Payment links, live ads and sent emails aren't in the repo, so not my concern." | You can't change them, but you must list them. They are where customers meet the fact. |
 | "I'll just type the new value into the page." | That adds another copy to drift. Point the page at the owner, or list the hard-coded copy. |
 | "The shared module feeds another page; safer not to touch it." | Then the two pages disagree. Change it and check the other page, or list it as open. |
