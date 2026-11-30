@@ -1,0 +1,6 @@
+{
+  "name": "course-kit",
+  "description": "Create and repackage online courses with the 30-day course-creator method: validate an idea and map the minimum viable course (course-architect), write every recorded script starting with the value video (course-scriptwriter), build lesson pages, prompts, worksheets and an LMS outline (course-builder), and turn scripts into locked-theme reveal.js decks (course-deck).",
+  "version": "1.0.0",
+  "author": { "name": "SuperWebPros" }
+}
