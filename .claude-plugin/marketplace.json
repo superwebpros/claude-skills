@@ -28,6 +28,12 @@
       "displayName": "MSU Course",
       "source": "./plugins/msu-course",
       "description": "Run MSU SSC 490-005 (AI Workflows & Organizational Intelligence) like a client project: plan sessions and milestone sprints as outcome/steering plans with a calendar sync pass, capture post-class retrospectives that push concrete edits into downstream plans, and write student-facing session docs, milestone docs, step examples and team templates."
+    },
+    {
+      "name": "course-kit",
+      "displayName": "Course Kit",
+      "source": "./plugins/course-kit",
+      "description": "Create and repackage online courses with the 30-day course-creator method: validate an idea and map the minimum viable course (course-architect), write every recorded script starting with the value video (course-scriptwriter), build lesson pages, prompts, worksheets and an LMS outline (course-builder), and turn scripts into locked-theme reveal.js decks (course-deck)."
     }
   ]
 }
