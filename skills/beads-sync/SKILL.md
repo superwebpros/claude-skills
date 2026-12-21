@@ -4,7 +4,7 @@ description: Diagnose, initialize, repair, and sync Beads (bd) issue databases a
 compatibility: Needs the bd (beads) CLI >= 1.0.0, dolt, and ssh. The persistent-tunnel option is macOS-only (launchd).
 metadata:
   author: superwebpros
-  version: "1.1"
+  version: "1.2"
 ---
 
 # Beads Sync & Remote Setup
@@ -50,7 +50,11 @@ Run: bd ready (or bd dolt pull)
  ├── Error: "address already in use"
  │    └── Something else (often a stale tunnel) holds $BEADS_REMOTE_PORT (see Section 2)
  ├── Error: "column could not be found" / schema drift
- │    └── Case 3: bd CLI version mismatch. Upgrade to >= 1.0.0 (`brew upgrade beads`)
+ │    └── Case 3: bd CLI and database schema differ. Do NOT upgrade or migrate on your own:
+ │         run `bd --version`, stop syncing, and ask the person who runs the beads server.
+ │         bd 1.4.0 migrates schemas one way, and a clone that migrates on its own can fork
+ │         from the shared remote for good (beads #4259). Never set BD_ALLOW_MIGRATE or
+ │         BD_ALLOW_REMOTE_MIGRATE, and never run `bd migrate` because an error suggested it.
  └── Error: "no common ancestor"
       └── Case 4: Remote and local diverged (see Section 4)
 ```
