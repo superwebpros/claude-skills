@@ -61,6 +61,7 @@ https://github.com/superwebpros/claude-skills/tree/main/plugins/<plugin>/skills/
 | Skill | What it does | Prerequisites |
 |---|---|---|
 | [ad-scriptwriter](./skills/ad-scriptwriter/) | Direct-response short-form video ad scripts (9:16) in the AI Process Pros voice | — |
+| [direct-response-copywriter](./skills/direct-response-copywriter/) | Direct-response copy for any format: picks the format's playbook (ads, landing pages, email, VSL, postcards, checkout), studies the Swipe File, drafts and scores | SWP Swipe File connector (works without it, but says so); a brand pack |
 | [beads-sync](./skills/beads-sync/) | Diagnose and sync Beads (`bd`) with the team's shared Dolt remote | `BEADS_REMOTE_*` vars (team: `~/.credentials/beads-remote.env`) |
 | [paid-media-strategy](./skills/paid-media-strategy/) | Platform-neutral judgment for paid campaigns: tests with read points, sample sense, like-for-like comparisons, creative read order | — |
 | [news-minute](./skills/news-minute/) | Fact-checked, avatar-ready news-roundup video scripts (HOOK/BODY/CTA) from a brief of picks; voice and rules come from a show pack | A show pack (context); `heygen-render` to dry-run |
