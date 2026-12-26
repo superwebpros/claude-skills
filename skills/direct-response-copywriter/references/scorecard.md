@@ -25,9 +25,10 @@ Give each a number and quote the line that earned it.
 | **Argument** | Jumps, or leaves a term unexplained | Mostly in order | Each line sets up the next |
 | **Objection** | Ignored | Mentioned | The main one is beaten |
 | **Ask** | Buried or vague | Clear | Direct, with the reason to do it now |
+| **Excitement** | Polite, careful, brochure-like | Interesting | They want it now; at least one line they'd repeat to a friend |
 | **Voice** | Generic, hedged or salesy in the wrong way | Mostly theirs | Sounds like them, at full strength |
 
-**READY:** all gates pass; Hook, Value, Specific and Ask are 4 or more; nothing else is below 3; the playbook's "It fails
+**READY:** all gates pass; Hook, Value, Specific, Excitement and Ask are 4 or more; nothing else is below 3; the playbook's "It fails
 if" list is clear. Everything else is **NOT READY**. "It's only an awareness piece" isn't an exception.
 
 ## Last look

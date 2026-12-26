@@ -70,6 +70,17 @@ Write **10 hooks or headlines across at least 3 different angles** (pain, mechan
 useful tip), keep the best 3, then build the piece with the playbook. See
 [hooks-and-headlines.md](references/hooks-and-headlines.md).
 
+**Excite them. Safe copy is failed copy.** Accuracy limits the facts you may use, never the energy you bring to them.
+- Write the first draft hot: the biggest true promise, the sharpest image, the line you'd be nervous to send. Then
+  check the facts. Correct what's false; don't sand down what's bold.
+- **Make them want it.** Show the moment after it works: what they're holding, saying or finally done with. Pain earns
+  attention; desire earns the click. Every piece needs both.
+- Give the hook some nerve: a surprise, a dare, a confession, a clash, a secret. If it would sit comfortably in a
+  brochure, throw it out.
+- Vary the rhythm. A long line that builds, then a short one that lands.
+- Among your 10 hooks, make at least 3 that feel too bold. Keep one in your final three unless it's untrue or breaks a rule.
+- Caveats, disclaimers and doubts go in the handoff note, not the copy, unless the law or the platform requires them there.
+
 Rules for every format:
 
 - **Start with the feeling, not your category.** People don't scroll past thinking about your product type or
