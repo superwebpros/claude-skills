@@ -67,8 +67,12 @@ Spoken words for that slide...
   quote.
 - Set `deck: needed` when the video uses slides. That's the hand-off to `course-deck`.
 - **Avatar version:** when it will be rendered with an avatar, add a `## Avatar` section in
-  HOOK/BODY/CTA form. Move the cues into VISUAL NOTES, and drop the CAPITALS emphasis. Details are in
-  `recording.md`.
+  HOOK/BODY/CTA form. Move the cues into VISUAL NOTES. **Keep the CAPITALS emphasis** and mark
+  delivery: a stressed word in CAPS, short sentences, an ellipsis before a term you name, delivery tags
+  (`[rushed]`, `[slowly]`, `[pause]`, `[quietly]`, `[emphatic]`) and a real beat before the punch line.
+  Mood tags alone read flat. Rules: `heygen-compound`, *Writing for delivery*. Then hear it with
+  `voice-preview` before anyone spends HeyGen credits. Other details are in `recording.md`; where it says
+  to drop capitals, this rule wins.
 
 ## Video-specific notes (full guidance in the method notes)
 - **Value:** its one job is to make the value plainly greater than the price. It has a hook, a story or

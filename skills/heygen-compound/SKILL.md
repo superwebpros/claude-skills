@@ -86,8 +86,11 @@ the right call. There is no `--force`, because there is no hard block to escape;
    Details: [references/auth.md](references/auth.md).
 2. **Publication metadata must sit after `<!-- END VO -->`.** Otherwise headings
    and hashtags land in the voiceover and get read aloud. Audio tags must come
-   from the vocabulary: `thoughtful`, `serious`, `reassuring`, `confident`,
-   `curious`. Details: [references/script-formatting.md](references/script-formatting.md).
+   from the vocabulary: mood (`thoughtful`, `serious`, `reassuring`, `confident`,
+   `curious`) and delivery (`rushed`, `slowly`, `pause`, `quietly`, `emphatic`).
+   **Mark where the emphasis goes, not just the mood**: mood tags alone read flat.
+   Details: [references/script-formatting.md](references/script-formatting.md)
+   ("Writing for delivery").
 3. **Don't use the HeyGen MCP tools for final renders.** They cannot express
    `voice_settings.engine_settings`, so `eleven_v3` is never selected and
    ElevenLabs audio tags are spoken aloud. Read-only queries (list avatars,
