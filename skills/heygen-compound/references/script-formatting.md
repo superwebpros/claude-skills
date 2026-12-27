@@ -63,8 +63,8 @@ contain `*` or a newline. New authoring SHOULD use the bare form.
 noise. `[instagram, linkedin]` or `[excited]` inside a VO section is a blocking error.
 
 **R5. VO text MUST NOT contain `#`, `**`, `---`, markdown links, or list markers.** They
-are read aloud (`#SomeBrand` becomes "hashtag some brand"). Carry emphasis with audio tags
-and sentence construction.
+are read aloud (`#SomeBrand` becomes "hashtag some brand"). Carry emphasis with audio tags,
+CAPS on the stressed word, and sentence construction (see *Writing for delivery*).
 
 **R6. Visual notes, on-screen text, and publication metadata sit outside the VO sections**:
 before `**HOOK:**` or after `<!-- END VO -->`.
@@ -75,6 +75,9 @@ boundary does not depend on how the metadata block happens to be formatted.
 ## 3. Audio-tag vocabulary
 
 Lowercase, one word, in square brackets, at the start of the sentence or clause they govern.
+Tags can stack: `[emphatic] [slowly] Context beats prompt tricks.`
+
+**Mood tags** set the register of a passage:
 
 | Tag | Use it when |
 |---|---|
@@ -84,7 +87,46 @@ Lowercase, one word, in square brackets, at the start of the sentence or clause 
 | `[confident]` | Delivering the fix, recommendation, or prescription. |
 | `[curious]` | Posing the question the piece answers, or inviting the viewer to check their own situation. |
 
+**Delivery tags** shape pacing and volume for the clause that follows:
+
+| Tag | Use it when |
+|---|---|
+| `[rushed]` | Setup the viewer already half-knows. Speeding it up makes the slow line after it land. |
+| `[slowly]` | The phrase the passage turns on: the term being named, the punch line. |
+| `[pause]` | A deliberate beat before the line that matters. One per section at most. |
+| `[quietly]` | An aside, or the thing being dismissed. Dropping volume makes the next line feel louder. |
+| `[emphatic]` | The claim you want quoted back. Pair with `[slowly]` on a punch line. |
+
 Anything else in brackets is a blocking error.
+
+### Writing for delivery
+
+Mood tags alone produce an even, narrow-band read: it sounds like the speaker but nothing
+lands. Mark where the emphasis goes:
+
+1. **CAPS on the stressed word**, one or two per point: "save your team a LOT of time." Never `**`.
+2. **Hammer a phrase with periods**: "EVERY. Single. Time."
+3. **An ellipsis before a term you are naming**: "something called... prompt engineering."
+4. **Short sentences instead of lists**: "Secret phrases. Magic formulas."
+5. **Contrast pace and volume**: `[rushed]` setup, `[slowly]` payoff; `[quietly]` the dismissed
+   thing, `[emphatic]` the claim.
+6. **Give the punch line its own beat.** HeyGen renders long pauses at roughly half the length
+   the ElevenLabs preview does, so use `[pause]`, a paragraph break, or a one-line sentence;
+   a comma does not survive.
+
+```markdown
+❌  [confident] Consultants told owners they had to master something called prompt
+    engineering. There were books of secret phrases and magic formulas. Let me save your team
+    a lot of time. Context beats prompt tricks. Every single time.
+
+✅  [confident] [rushed] Consultants told owners they had to master something called...
+    [slowly] prompt engineering. [quietly] There were books of secret phrases. Magic formulas.
+    [pause] [serious] Let me save your team a LOT of time. [emphatic] [slowly] Context beats
+    prompt tricks. EVERY. Single. Time.
+```
+
+Hear it before rendering: the `voice-preview` skill renders the spoken text as audio for a
+few thousand ElevenLabs characters, before any HeyGen credits are spent.
 
 Tags are **not spoken** on the OAuth CLI path: `heygen-render` sends
 `voice_settings.engine_settings` with `engine_type: elevenlabs` and `model: eleven_v3`.
@@ -116,6 +158,7 @@ unrecognised `format` skips the budget check entirely, so declare one.
 3. Keep `[VISUAL NOTES: …]`, on-screen text, and the metadata block outside VO sections.
 4. Keep markdown out of spoken text: no `#`, no `**`, no `---`, no links, no list markers.
 5. Only use tags from the vocabulary; never put platform names, timestamps, or metadata in
-   brackets inside a VO section.
+   brackets inside a VO section. Mark emphasis (CAPS, delivery tags, a beat before the punch
+   line), not only mood.
 6. Declare `format:` in the frontmatter and write to its budget.
 7. Verify with `heygen-render <script.md> --dry-run` and read the VO text it prints.
